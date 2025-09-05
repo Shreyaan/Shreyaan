@@ -8,9 +8,9 @@
 ![WakaTime Stats](https://wakatime.com/share/@shreyaans20/e4982542-6255-488e-adfa-682c91a45450.png)]
 
     
-- 🌱 I’m currently working working @ Byteleap
+- 🌱 I’m currently working working @ Autonomix
 
-- 💬 Ask me about **TS, JS, NextJs, Python, Flask, Postgresql, Html, Css, React, Nodejs**
+- 💬 Ask me about **TS, JS, NextJs, Python, Fastapi, Postgresql, Html, Css, React, Nodejs, java, srpingbot**
 
 - 📫 How to reach me [https://www.shreyaan.me/contact](https://www.shreyaan.me/contact)
 
