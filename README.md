@@ -10,7 +10,7 @@
     
 - 🌱 I’m currently working working @ Autonomix
 
-- 💬 Ask me about **TS, JS, NextJs, Python, Fastapi, Postgresql, Html, Css, React, Nodejs, java, srpingbot**
+- 💬 Ask me about **TS, JS, NextJs, Python, Fastapi, Postgresql, Html, Css, React, Nodejs, java, springboot**
 
 - 📫 How to reach me [https://www.shreyaan.me/contact](https://www.shreyaan.me/contact)
 
