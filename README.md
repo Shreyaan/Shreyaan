@@ -14,7 +14,7 @@
 
 - 📫 How to reach me [https://www.shreyaan.me/contact](https://www.shreyaan.me/contact)
 
--  👨‍💻 All of my projects are available at [https://www.shreyaan.me/](https://www.shreyaan.me/) (no longer maintained)
+-  👨‍💻 All of my projects are available at [https://www.shreyaan.me/](https://www.shreyaan.me/) 
 
 
 <h3 align="left">Connect with me:</h3>
