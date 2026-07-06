@@ -1,255 +1,69 @@
-<h1 align="center">Hi 👋, I'm Shreyaan Seth</h1>
-<h3 align="center">A passionate FullStack developer from India</h3>
+<h1 align="center">Shreyaan Seth</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shreyaan&label=Profile%20views&color=0e75b6&style=flat" alt="shreyaan" /> </p>
-
-[![wakatime](https://wakatime.com/badge/user/7ff87e66-1b59-41b4-bb1d-ec8cec5371c3.svg)](https://wakatime.com/@7ff87e66-1b59-41b4-bb1d-ec8cec5371c3)
-
-![WakaTime Stats](https://wakatime.com/share/@shreyaans20/e4982542-6255-488e-adfa-682c91a45450.png)]
-
-    
-- 🌱 I’m currently working working @ Autonomix
-
-- 💬 Ask me about **TS, JS, NextJs, Python, Fastapi, Postgresql, Html, Css, React, Nodejs, java, springboot**
-
-- 📫 How to reach me [https://www.shreyaan.me/contact](https://www.shreyaan.me/contact)
-
--  👨‍💻 All of my projects are available at [https://www.shreyaan.me/](https://www.shreyaan.me/) 
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/in/shreyaan-seth/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="in/shreyaan-seth/" height="30" width="40" /></a>
+<p align="center">
+  Backend & AI systems engineer building agent runtimes, RAG infrastructure, workflow orchestration, and production backends.
 </p>
 
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
+<p align="center">
+  <a href="https://www.shreyaan.me">Website</a> |
+  <a href="https://www.shreyaan.me/contact">Contact</a> |
+  <a href="https://linkedin.com/in/shreyaan-seth">LinkedIn</a> |
+  <a href="https://github.com/Shreyaan">GitHub</a>
+</p>
 
-
-
-### Frontend  
-<div align="center">
-  <a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"
-    ><img
-      style="margin: 10px"
-      src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg"
-      alt="HTML5"
-      height="50"
-  /></a>
-  <a href="https://www.w3schools.com/css/" target="_blank"
-    ><img
-      style="margin: 10px"
-      src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg"
-      alt="CSS3"
-      height="50"
-  /></a>
-  <a href="https://www.javascript.com/" target="_blank"
-    ><img
-      style="margin: 10px"
-      src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg"
-      alt="JavaScript"
-      height="50"
-  /></a>
-  <a href="https://www.typescriptlang.org/" target="_blank"
-    ><img
-      style="margin: 10px"
-      src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg"
-      alt="TypeScript"
-      height="50"
-  /></a>
-  <a href="https://reactjs.org/" target="_blank"
-    ><img
-      style="margin: 10px"
-      src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg"
-      alt="React"
-      height="50"
-  /></a>
-  <a href="https://www.tailwindcss.com/" target="_blank"
-    ><img
-      style="margin: 10px"
-      src="https://profilinator.rishav.dev/skills-assets/tailwindcss.svg"
-      alt="Tailwind CSS"
-      height="50"
-  /></a>
-  <a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"
-    ><img
-      style="margin: 10px"
-      src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg"
-      alt="Bootstrap"
-      height="50"
-  /></a>
-  <a href="https://nextjs.org/" target="_blank"
-    ><img
-      style="margin: 10px"
-      src="https://profilinator.rishav.dev/skills-assets/nextjs.png"
-      alt="NextJS"
-      height="50"
-  /></a>
-  <a href="https://nodejs.org/" target="_blank"
-  ><img
-    style="margin: 10px"
-    src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg"
-    alt="Node.js"
-    height="50"
-/></a>
-  <a href="https://expressjs.com/" target="_blank"
-    ><img
-      style="margin: 10px"
-      src="https://profilinator.rishav.dev/skills-assets/express-original-wordmark.svg"
-      alt="Express.js"
-      height="50"
-  /></a>
-  <a href="https://wordpress.com/" target="_blank"
-    ><img
-      style="margin: 10px"
-      src="https://profilinator.rishav.dev/skills-assets/wordpress.png"
-      alt="WordPress"
-      height="50"
-  /></a>
-  <a href="https://firebase.google.com/" target="_blank"
-    ><img
-      style="margin: 10px"
-      src="https://profilinator.rishav.dev/skills-assets/firebase.png"
-      alt="Firebase"
-      height="50"
-  /></a>
-  <a href="https://github.com/" target="_blank"
-    ><img
-      style="margin: 10px"
-      src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg"
-      alt="Git"
-      height="50"
-  /></a>
-  <a href="https://www.adobe.com/in/products/xd.html" target="_blank"
-    ><img
-      style="margin: 10px"
-      src="https://profilinator.rishav.dev/skills-assets/adobexd.png"
-      alt="Adobe XD"
-      height="50"
-  /></a>
- 
-  <a href="https://webpack.js.org/" target="_blank"
-    ><img
-      style="margin: 10px"
-      src="https://profilinator.rishav.dev/skills-assets/webpack-original.svg"
-      alt="Webpack"
-      height="50"
-  /></a>
-  <a href="https://www.adobe.com/in/products/premiere.html" target="_blank"
-    ><img
-      style="margin: 10px"
-      src="https://profilinator.rishav.dev/skills-assets/adobepremierepro.png"
-      alt="Premiere Pro"
-      height="50"
-  /></a>
-  <a href="https://graphql.org/" target="_blank"
-    ><img
-      style="margin: 10px"
-      src="https://profilinator.rishav.dev/skills-assets/graphql.png"
-      alt="GraphQL"
-      height="50"
-  /></a>
-  <a href="https://www.adobe.com/in/products/photoshop.html" target="_blank"
-    ><img
-      style="margin: 10px"
-      src="https://profilinator.rishav.dev/skills-assets/photoshop-plain.svg"
-      alt="Photoshop"
-      height="50"
-  /></a>
-  <a href="https://www.jestjs.io/" target="_blank"
-    ><img
-      style="margin: 10px"
-      src="https://profilinator.rishav.dev/skills-assets/jest.svg"
-      alt="Jest"
-      height="50"
-  /></a>
-  <a href="https://www.adobe.com/in/products/aftereffects.html" target="_blank"
-    ><img
-      style="margin: 10px"
-      src="https://profilinator.rishav.dev/skills-assets/aftereffects.png"
-      alt="After Effects"
-      height="50"
-  /></a>
-  <a href="https://www.figma.com/" target="_blank"
-    ><img
-      style="margin: 10px"
-      src="https://profilinator.rishav.dev/skills-assets/figma-icon.svg"
-      alt="Figma"
-      height="50"
-  /></a>
-  <a href="https://www.mongodb.com/" target="_blank"
-    ><img
-      style="margin: 10px"
-      src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg"
-      alt="MongoDB"
-      height="50"
-  /></a>
-</div>
-
-
-</td><td valign="top" width="33%">
-
-
-
-### Backend  
-<div align="center">  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" /></a>  
-<a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" /></a>  
-<a href="https://nodejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="50" /></a>  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://www.nginx.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nginx-original.svg" alt="Nginx" height="50" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://expressjs.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/express-original-wordmark.svg" alt="Express.js" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://redux.js.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/redux-original.svg" alt="Redux" height="50" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
-<a href="https://www.postgresql.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/postgresql-original-wordmark.svg" alt="PostgreSQL" height="50" /></a>  
-<a href="https://nextjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nextjs.png" alt="NextJS" height="50" /></a>  
-<a href="https://graphql.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/graphql.png" alt="GraphQL" height="50" /></a>  
-<a href="https://www.jestjs.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/jest.svg" alt="Jest" height="50" /></a>  
-<a href="https://firebase.google.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/firebase.png" alt="Firebase" height="50" /></a>  
-</div>
-
-</td><td valign="top" width="33%">
-
-
-
-### DevOps  
-<div align="center">  
-<a href="https://cloud.google.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/google_cloud-icon.svg" alt="GCP" height="50" /></a>  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
-<a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" /></a>  
-<a href="https://kubernetes.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/kubernetes-icon.svg" alt="Kubernetes" height="50" /></a>  <a href="https://jestjs.io" target="_blank" rel="noreferrer">
-    <img
-      src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg"
-      alt="jest"
-      width="40"
-      height="40"
-    />
-  </a>  <a
-    href="https://github.com/puppeteer/puppeteer"
-    target="_blank"
-    rel="noreferrer"
-  >
-    <img
-      src="https://www.vectorlogo.zone/logos/pptrdev/pptrdev-official.svg"
-      alt="puppeteer"
-      width="40"
-      height="40"
-    />
+<p align="center">
+  <a href="https://wakatime.com/@7ff87e66-1b59-41b4-bb1d-ec8cec5371c3">
+    <img src="https://wakatime.com/badge/user/7ff87e66-1b59-41b4-bb1d-ec8cec5371c3.svg" alt="WakaTime" />
   </a>
-</div>
+  <img src="https://komarev.com/ghpvc/?username=Shreyaan&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
 
-</td></tr></table>  
+---
 
+I like the part of AI products that has to keep working after the demo: durable execution state, scoped tools, retries, memory, tenant isolation, evals, observability, and deployment paths that survive real users.
 
-## Github Stats
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shreyaan&show_icons=true&locale=en&layout=compact" alt="shreyaan" /></p>
+Right now I work as an **Engineering Lead, Backend & AI Infrastructure** at **Autonomix Solutions**, where I build and operate backend-heavy AI systems across agents, retrieval, real-time workflows, infrastructure, and product delivery.
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=shreyaan&show_icons=true&locale=en" alt="shreyaan" /></p>
+## What I Build
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=shreyaan&" alt="shreyaan" /></p>
+- **Agent runtimes and harnesses**: tool execution, context management, memory, delegation, approvals, retries, long-running workflows, and human-in-the-loop paths.
+- **RAG and knowledge systems**: multi-tenant ingestion, semantic and keyword retrieval, vector indexes, scoped memory, fault-tolerant embedding jobs, and retrieval quality checks.
+- **Production backends**: APIs, workers, queues, WebSockets, WebRTC, database design, monitoring, rollback, CI/CD, and cloud deployments.
+- **Product systems end to end**: from ambiguous requirements to architecture, implementation, debugging, performance work, and launch.
 
+## Production Proof
+
+- Built the core harness for a production multi-agent platform from scratch inside a small engineering team.
+- Reworked agent execution around stateless workers, durable run state, idempotent operations, execution journals, and retry-safe recovery.
+- Operate 10 concurrent production services across VM fleets, containers, and serverless paths.
+- Reduced a critical API path from about 7 seconds to 400 ms through query-plan analysis, indexing, request-path refactoring, and caching.
+- Improved a Next.js application by roughly 50% with bundle analysis, dynamic imports, rendering optimization, and caching changes.
+- Learned Java/Spring Boot in about three weeks to help lead a four-month enterprise delivery.
+
+## Public Work
+
+- **Diet Paglu**: AI-powered nutrition tracking for Indian food, built around low-friction meal logging through photos, voice, chat, and WhatsApp.
+- **[ScamGuardian](https://github.com/Shreyaan/ScamGaurdian)**: Chrome extension for spotting potentially fraudulent websites using URL analysis, scanning APIs, and warning flows.
+- **[Modern Developer Toolkit](https://github.com/Shreyaan/modern-developer-toolkit)**: curated map of modern tools across AI, databases, infrastructure, deployment, observability, and product engineering.
+
+## Stack I Reach For
+
+- **Languages**: TypeScript, Python, Java, JavaScript
+- **Backend**: Bun, Node.js, Hono, ElysiaJS, FastAPI, Express, Spring Boot
+- **Data and async**: PostgreSQL, pgvector, MongoDB, Redis, Weaviate, RabbitMQ, Amazon SQS, background workers, webhooks
+- **AI systems**: agent harnesses, tool orchestration, RAG, embeddings, memory, evals, model routing, token/cost visibility
+- **Infra**: AWS, GCP, Docker, Linux, GitHub Actions, CI/CD, VM fleet management, monitoring, rollback
+
+## A Few Things I Care About
+
+- Simple systems that are easy to reason about under pressure.
+- Explicit boundaries over implicit magic.
+- Observability before guesswork.
+- Latency, cost, and failure modes as first-class product concerns.
+- Shipping the boring reliability work that makes ambitious products feel calm.
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Shreyaan&show_icons=true&hide_title=true&hide_border=true&theme=transparent" alt="GitHub stats" />
+</p>
