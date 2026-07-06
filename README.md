@@ -67,5 +67,5 @@ Right now I work as an **Engineering Lead, Backend & AI Infrastructure** at **Au
 ## Commit Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shreyaan&theme=github-compact&hide_border=true" alt="Shreyaan's GitHub activity graph" />
+  <img src="https://wakatime.com/share/@shreyaans20/e4982542-6255-488e-adfa-682c91a45450.png" alt="Shreyaan's WakaTime activity graph" />
 </p>
