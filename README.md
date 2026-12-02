@@ -22,7 +22,7 @@
 
 I like the part of AI products that has to keep working after the demo: durable execution state, scoped tools, retries, memory, tenant isolation, evals, observability, and deployment paths that survive real users.
 
-Right now I work as an **Technical Lead** at **Autonomix Innovative Solutions**, where I build and operate backend-heavy AI systems across agents, retrieval, real-time workflows, infrastructure, and product delivery.
+Right now I work as a **Technical Lead** at **Autonomix Innovative Solutions**, where I build and operate backend-heavy AI systems across agents, retrieval, real-time workflows, infrastructure, and product delivery.
 
 ## Start Here
 
