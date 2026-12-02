@@ -1,12 +1,12 @@
 <h1 align="center">Shreyaan Seth</h1>
 
 <p align="center">
-  Backend & AI systems engineer building agent runtimes, RAG infrastructure, workflow orchestration, and production backends.
+  Backend & AI Infrastructure Engineer: agent runtimes, durable workflows, realtime voice AI, PostgreSQL, and AWS.
 </p>
 
 <p align="center">
   <a href="https://www.shreyaan.me">Website</a> |
-  <a href="https://www.shreyaan.me/contact">Contact</a> |
+  <a href="https://www.shreyaan.me/case-studies">Case studies</a> |
   <a href="https://linkedin.com/in/shreyaan-seth">LinkedIn</a> |
   <a href="https://github.com/Shreyaan">GitHub</a>
 </p>
@@ -24,6 +24,21 @@ I like the part of AI products that has to keep working after the demo: durable 
 
 Right now I work as an **Engineering Lead, Backend & AI Infrastructure** at **Autonomix Solutions**, where I build and operate backend-heavy AI systems across agents, retrieval, real-time workflows, infrastructure, and product delivery.
 
+## Start Here
+
+**Open source**
+- **[OpenRouter AI SDK provider, PR #511](https://github.com/OpenRouterTeam/ai-sdk-provider/pull/511)**: authored and merged the upstream Vercel AI SDK v7 migration to the LanguageModelV4 spec (46 files: model contracts, streaming, tests).
+- **[Coolify](https://github.com/coollabsio/coolify)**: contributor to the open-source self-hosting platform.
+
+**Engineering write-ups** (client names removed, numbers real)
+- [When an agent boundary stopped paying for itself](https://www.shreyaan.me/case-studies/agent-runtime-architecture): cut one mandatory LLM round-trip, ~35s → ~13s on multi-step queries.
+- [Making long-running workflows survive process failure](https://www.shreyaan.me/case-studies/durable-workflow-runtime): persisted waits, approvals, duplicate-safe resume claims on PostgreSQL.
+- [Moving tenant isolation from agent prompts into PostgreSQL RLS](https://www.shreyaan.me/case-studies/postgres-rls-agent-isolation): the database, not the model, decides which rows an AI SQL agent sees.
+- [Right-sizing an overprovisioned production PostgreSQL workload](https://www.shreyaan.me/case-studies/production-postgres-rightsizing): RDS spend $988 → $320/month, sized from peaks, not averages.
+
+**Product**
+- **[Diet Paglu](https://dietpaglu.com)**: AI nutrition tracking for Indian food, with photo, voice, chat, and WhatsApp meal logging on PostgreSQL and Next.js.
+
 ## What I Build
 
 - **Agent runtimes and harnesses**: tool execution, context management, memory, delegation, approvals, retries, long-running workflows, and human-in-the-loop paths.
@@ -40,9 +55,8 @@ Right now I work as an **Engineering Lead, Backend & AI Infrastructure** at **Au
 - Improved a Next.js application by roughly 50% with bundle analysis, dynamic imports, rendering optimization, and caching changes.
 - Learned Java/Spring Boot in about three weeks to help lead a four-month enterprise delivery.
 
-## Public Work
+## Other Public Work
 
-- **Diet Paglu**: AI-powered nutrition tracking for Indian food, built around low-friction meal logging through photos, voice, chat, and WhatsApp.
 - **[ScamGuardian](https://github.com/Shreyaan/ScamGaurdian)**: Chrome extension for spotting potentially fraudulent websites using URL analysis, scanning APIs, and warning flows.
 - **[Modern Developer Toolkit](https://github.com/Shreyaan/modern-developer-toolkit)**: curated map of modern tools across AI, databases, infrastructure, deployment, observability, and product engineering.
 
